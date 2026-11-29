@@ -2,7 +2,7 @@
 
 **AI that makes it to production in finance and operations.**
 
-Clearbuild Labs is a one-person senior software studio based in Spain, working with finance and operations teams in the EU and the US. I take one back-office workflow, such as supplier invoices, bank reconciliation, collections or vendor onboarding, from AI pilot to a system your auditors can follow.
+Clearbuild Labs is a one-person senior software studio based in Spain, working with finance and operations teams in the EU and the US. I take one back-office workflow, such as supplier invoices, bank reconciliation, collections or vendor onboarding, from AI pilot to a system your auditors can follow. I also integrate AI into the tools your team already uses and build voice agents that answer supplier and customer calls.
 
 ### How I work
 - **Measure first.** Every system ships with an evaluation set built from real cases, measured accuracy and cost per operation.
@@ -16,9 +16,15 @@ Clearbuild Labs is a one-person senior software studio based in Spain, working w
 | AI Production Review | 3 weeks | Accuracy and cost per operation measured on your data, EU AI Act classification, a go or no-go roadmap |
 | Validated Prototype | 6 to 8 weeks | A working AI workflow deployed in your cloud, with evaluations and a cost dashboard |
 | AI in Operation | Monthly | Quality and cost monitoring, updates when models or data change |
+| AI integration | Custom project | Language models connected to your ERP, CRM, email and documents, inside Teams, Slack or your intranet |
+| Voice agents and voice chat | Custom project | Real-time voice agents on your phone line or voice chat in your website or app, with handover to a person |
+
+### Case studies
+- [LogiAccounting Pro](https://clearbuildlabs.com/en/cases/logiaccounting-pro/): logistics and accounting in one platform, with cash flow forecasting and anomaly detection. Includes a 64-second video demo.
+- [MediConnect Pro](https://clearbuildlabs.com/en/cases/mediconnect-pro/): an AI assistant integrated with GPT-4 and Claude in a real-time, role-based platform.
 
 ### Stack
-Python · FastAPI · TypeScript · React · Next.js · NestJS · PostgreSQL · Redis · Docker · AWS · Azure · Cloudflare · OpenAI · Anthropic
+Python · FastAPI · TypeScript · React · Next.js · NestJS · PostgreSQL · Redis · WebSockets · Docker · AWS · Azure · Cloudflare · OpenAI · Anthropic
 
 ### Free tools
 - [AI production readiness score](https://clearbuildlabs.com/en/tools/#scorecard)
