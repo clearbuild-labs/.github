@@ -19,9 +19,10 @@ Clearbuild Labs is a one-person senior software studio based in Spain, working w
 | AI integration | Custom project | Language models connected to your ERP, CRM, email and documents, inside Teams, Slack or your intranet |
 | Voice agents and voice chat | Custom project | Real-time voice agents on your phone line or voice chat in your website or app, with handover to a person |
 
-### Case studies
-- [LogiAccounting Pro](https://clearbuildlabs.com/en/cases/logiaccounting-pro/): logistics and accounting in one platform, with cash flow forecasting and anomaly detection. Includes a 64-second video demo.
-- [MediConnect Pro](https://clearbuildlabs.com/en/cases/mediconnect-pro/): an AI assistant integrated with GPT-4 and Claude in a real-time, role-based platform.
+### Case studies (with narrated video demos)
+- [LogiAccounting Pro](https://clearbuildlabs.com/en/cases/logiaccounting-pro/): logistics and accounting in one platform, with cash flow forecasting and anomaly detection.
+- [MediConnect Pro](https://clearbuildlabs.com/en/cases/mediconnect-pro/): an AI assistant integrated with GPT-4 and Claude in a role-based platform, with appointments and digital prescriptions.
+- [ServiLocal](https://clearbuildlabs.com/en/cases/servilocal/): a local services marketplace with nearby search on PostGIS, bookings, Stripe payments and an AI assistant, in ten languages.
 
 ### Stack
 Python · FastAPI · TypeScript · React · Next.js · NestJS · PostgreSQL · Redis · WebSockets · Docker · AWS · Azure · Cloudflare · OpenAI · Anthropic
