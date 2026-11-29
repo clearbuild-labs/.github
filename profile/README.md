@@ -2,9 +2,9 @@
 
 **AI that makes it to production in finance and operations.**
 
-Clearbuild Labs is a one-person senior software studio based in Spain, working with finance and operations teams in the EU and the US. I take one back-office workflow, such as supplier invoices, bank reconciliation, collections or vendor onboarding, from AI pilot to a system your auditors can follow. I also integrate AI into the tools your team already uses and build voice agents that answer supplier and customer calls.
+Clearbuild Labs is a small senior software studio based in Spain, with a development team, a CMO and a CFO, working with finance and operations teams in the EU and the US. We take one back-office workflow, such as supplier invoices, bank reconciliation, collections or vendor onboarding, from AI pilot to a system your auditors can follow. We also integrate AI into the tools your team already uses and build voice agents that answer supplier and customer calls.
 
-### How I work
+### How we work
 - **Measure first.** Every system ships with an evaluation set built from real cases, measured accuracy and cost per operation.
 - **Humans in control.** Doubtful cases go to a person, every decision is logged and there is always a way back to the manual process.
 - **EU AI Act by design.** Risk classification and technical documentation are part of the delivery, not an afterthought.
