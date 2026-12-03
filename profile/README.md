@@ -1,8 +1,8 @@
 # Clearbuild Labs
 
-**AI that makes it to production in finance and operations.**
+**We use AI to automate the repetitive work in your company.**
 
-We are a small team of senior developers based in Spain, with a CMO and a CFO on the business side. We work with finance and operations teams in Spain, the rest of Europe and the US. We take one back-office workflow, such as supplier invoices, bank reconciliation, collections or vendor onboarding, from AI pilot to a system your auditors can follow. We also integrate AI into the tools your team already uses and build voice agents that answer supplier and customer calls.
+We are a small team of senior developers based in Spain, with a CMO and a CFO on the business side. We work with companies in Spain, the rest of Europe and the US. Most of them already use ChatGPT, Claude or Copilot, but the AI cannot see their data. We take one repetitive process, such as supplier invoices, collections, bank reconciliation, shipments, contracts or clinical notes, and build a custom AI system connected to their tools that does that work every day, with measured results and a person in charge when needed. We also build voice agents that answer supplier and customer calls.
 
 ### How we work
 - **Measure first.** Every system ships with an evaluation set built from real cases, measured accuracy and cost per operation.
@@ -13,7 +13,7 @@ We are a small team of senior developers based in Spain, with a CMO and a CFO on
 ### Services
 | Offer | Duration | What you get |
 |---|---|---|
-| AI Production Review | 3 weeks | Accuracy and cost per operation measured on your data, EU AI Act classification, a go or no-go roadmap |
+| AI Assessment | 3 weeks | The process with the most potential, accuracy and cost per operation measured on your data, EU AI Act classification, a go or no-go roadmap |
 | Validated Prototype | 6 to 8 weeks | A working AI workflow deployed in your cloud, with evaluations and a cost dashboard |
 | AI in Operation | Monthly | Quality and cost monitoring, updates when models or data change |
 | AI integration | Custom project | Language models connected to your ERP, CRM, email and documents, inside Teams, Slack or your intranet |
@@ -26,6 +26,8 @@ We are a small team of senior developers based in Spain, with a CMO and a CFO on
 - [Collections and dunning](https://clearbuildlabs.com/en/use-cases/collections/): overdue invoices ranked by priority and reminders approved by a person.
 - [Assistant connected to the ERP](https://clearbuildlabs.com/en/use-cases/erp-ai-assistant/): questions in plain language, answered with the exact figure and its source.
 - [Shipment control tower](https://clearbuildlabs.com/en/use-cases/shipment-tracking/): one timeline per shipment and delay notices approved by a person.
+- [Contract review](https://clearbuildlabs.com/en/use-cases/contract-review/): each contract compared with your policy, deviating clauses flagged and the lawyer decides.
+- [Clinical documentation assistant](https://clearbuildlabs.com/en/use-cases/clinical-documentation/): with the patient's consent, the AI drafts the note and the doctor reviews and signs it.
 - [Voice agent in 10 languages](https://clearbuildlabs.com/en/#voice-demo): a supplier call about invoices, from the AI notice to the handover.
 
 All demos on [clearbuildlabs.com](https://clearbuildlabs.com/en/#demos).
@@ -39,6 +41,7 @@ Python · FastAPI · TypeScript · React · Next.js · NestJS · PostgreSQL · R
 ### Free tools
 - [AI production readiness score](https://clearbuildlabs.com/en/tools/)
 - [Cost per operation calculator](https://clearbuildlabs.com/en/tools/)
+- [Free mini assessment: which task to automate first](https://clearbuildlabs.com/en/free-assessment/)
 - [Free pilot review](https://clearbuildlabs.com/en/pilot-review/)
 
 ### Contact
